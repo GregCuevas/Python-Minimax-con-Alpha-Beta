@@ -2,6 +2,7 @@
 Algoritmo MINIMAX + ALPHA-BETA PRUNING
 Ejercicio 1 - Árbol de búsqueda
 Prof. Carlos B. Ogando M. - Introducción a la Inteligencia Artificial
+GREGORY CUEVAS - OWNER
 """
 
 import math
